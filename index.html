@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameVerse | Download Premium Games</title>
+  <link rel="shortcut icon" href="images/gv-logo.png" type="image/x-icon">
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/gv-logo.png" alt="GameVerse Logo" loading="lazy">
+        <div class="logo-text" bis_skin_checked="1">
+          <span>GameVerse</span>
+          <small>Your World of Games</small>
+        </div>
+      </a>
+
+      <div class="desktop-nav" bis_skin_checked="1">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="">Trending</a></li>
+          <li><a href="">Blog</a></li>
+        </ul>
+        
+        <div class="auth-buttons" bis_skin_checked="1">
+          <button class="btn btn-outline" id="loginBtn">Login</button>
+          <button class="btn btn-primary" id="registerBtn">Register</button>
+        </div>
+      </div>
+      
+      <div class="menu-icon" id="menuToggle" bis_skin_checked="1">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" bis_skin_checked="1">
+
+      <ul class="mobile-nav-links">
+        <li><a href="">Home</a></li>
+        <li><a href="">Games</a></li>
+        <li><a href="">Trending</a></li>
+        <li><a href="">Blog</a></li>
+      </ul>
+      
+      <div class="mobile-auth-buttons" bis_skin_checked="1">
+        <button class="btn btn-outline" id="mobileLoginBtn">Login</button>
+        <button class="btn btn-primary" id="mobileRegisterBtn">Register</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+  <img src="images/battlefield-redsec-battle-royale-5120x2880-33334.jpg" alt="Premium Modded Games" class="hero-banner" loading="lazy">
+  <img src="images/dying-light-the-beast-3840x2160-26244.jpg" alt="Premium Modded Games" class="hero-banner" loading="lazy">
+  <img src="images/the-finals-character-poster-3840x2160-33554.jpeg" alt="Premium Modded Games" class="hero-banner" loading="lazy">
+  </section>
+
+  <!-- Promo Section -->
+  <section class="promo-section">
+    <div class="promo-content" bis_skin_checked="1">
+      <i class="fas fa-fire" style="color: var(--accent);"></i>
+      <span>Experience Your Favorite Games on Mobile!</span>
+    </div>
+  </section>
+
+  <!-- Games Search -->
+  <div class="games-search" bis_skin_checked="1">
+    <input type="text" id="gamesSearchInput" placeholder="Search games...">
+    <i class="fas fa-search"></i>
+  </div>
+
+  <!-- View Toggle -->
+  <div class="view-toggle" bis_skin_checked="1">
+    <button class="view-toggle-btn active" id="gridViewBtn" title="Grid View">
+      <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#FFFFFF">
+        <path d="M120-510v-330h330v330H120Zm0 390v-330h330v330H120Zm390-390v-330h330v330H510Zm0 390v-330h330v330H510ZM180-570h210v-210H180v210Zm390 0h210v-210H570v210Zm0 390h210v-210H570v210Zm-390 0h210v-210H180v210Zm390-390Zm0 180Zm-180 0Zm0-180Z"/></svg>
+    </button>
+    <button class="view-toggle-btn" id="listViewBtn" title="List View">
+      <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#FFFFFF">
+        <path d="M350-220h470v-137H350v137ZM140-603h150v-137H140v137Zm0 187h150v-127H140v127Zm0 196h150v-137H140v137Zm210-196h470v-127H350v127Zm0-187h470v-137H350v137ZM140-160q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H140Z"/></svg>
+    </button>
+  </div>
+
+  <!-- Games List Section -->
+  <section class="games-list" id="gamesList">
+    <!-- Grid View (default) -->
+    <div class="grid-view" id="gridView" bis_skin_checked="1" style="display: grid;">
+      <!-- BeamNG.drive -->
+      <div class="game-card-grid animate-in" data-game="beamng" data-link="https://modxnet.com/Beamng.drive" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://avatars.githubusercontent.com/u/6404024?s=280&amp;v=4" alt="BeamNG.drive Mobile" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">BeamNG.drive Mobile</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v0.32.0.0</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- GTA 5 -->
+      <div class="game-card-grid animate-in delay-1" data-game="gta5" data-link="https://www.modxnet.com/GTA%205%20Mobile/" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://i.pinimg.com/736x/8f/01/03/8f010359c57da7850e723fa17a53b55e.jpg" alt="GTA 5 Mobile" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">GTA V Mobile</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v1.0.3095/1.68</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Assetto Corsa -->
+      <div class="game-card-grid animate-in delay-2" data-game="assetto" data-link="https://www.modxnet.com/Assetto%20Corsa/" bis_skin_checked="1">
+        <img src="https://i.postimg.cc/mgStnz0K/Picsart-25-10-16-14-24-02-706.jpg" alt="Assetto Corsa Mobile" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">Assetto Corsa Mobile</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v1.16.4</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Forza Horizon 5 -->
+      <div class="game-card-grid animate-in delay-3" data-game="forza" data-link="https://modxnet.com/Forza-horizon5" bis_skin_checked="1">
+        <img src="https://images.seeklogo.com/logo-png/40/1/forza-horizon-5-logo-png_seeklogo-406612.png" alt="Forza Horizon 5 Mobile" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">Forza Horizon 5 Mobile</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v1.656.386.0</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Euro Truck Simulator -->
+      <div class="game-card-grid animate-in" data-game="eurotruck" data-link="https://modxnet.com/Euro-Truck-Simulator" bis_skin_checked="1">
+        <img src="https://i.pinimg.com/564x/32/ae/e5/32aee5919f1c4e81da58627d21b3323a.jpg" alt="Euro Truck Simulator" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">Euro Truck Simulator 2 Mobile</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v1.0.0</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- CarX Street -->
+      <div class="game-card-grid animate-in delay-1" data-game="carx" data-link="https://modxnet.com/CarXstreet-Mod" bis_skin_checked="1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4pqJlpezWAKhl0bwwWy1GIc_zVOGXjHvz9Q&amp;s" alt="CarX Street Mobile" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">CarX Street Mod</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v1.3.0</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Watch Dogs 2 -->
+      <div class="game-card-grid animate-in delay-2" data-game="watchdogs" data-link="https://modxnet.com/Watchdogs-2" bis_skin_checked="1">
+        <img src="https://images.steamusercontent.com/ugc/180542583658076938/524D520DFF7C6671219DF93F38B195D435B93786/?imw=637&amp;imh=358&amp;ima=fit&amp;impolicy=Letterbox&amp;imcolor=%23000000&amp;letterbox=true" alt="Watch Dogs 2 Mobile" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">Watch Dogs 2 Mobile</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v1.0.5</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Rooftops & Alleys Mobile -->
+      <div class="game-card-grid animate-in delay-3" data-game="rooftops" data-link="https://modxnet.com/Rooftops&amp;Alleys" bis_skin_checked="1">
+        <img src="https://i.postimg.cc/W1bm7TRt/Fh-T2ixl-Wyl9-TPswg-KLF0j-Pp9j-Nuq.png" alt="Rooftops &amp; Alleys Mobile" class="game-thumbnail-grid" loading="lazy">
+        <div class="game-info-grid" bis_skin_checked="1">
+          <div class="game-title-grid" bis_skin_checked="1">Rooftops &amp; Alleys Mobile</div>
+          <div class="game-meta-grid" bis_skin_checked="1">
+            <span class="game-version-grid">v2.1.0</span>
+            <div class="game-rating-grid" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+    </div>
+    
+    <!-- List View (hidden by default) -->
+    <div class="list-view" id="listView" bis_skin_checked="1" style="display: none;">
+      <!-- BeamNG.drive -->
+      <div class="game-card animate-in" data-game="beamng" data-link="https://modxnet.com/Beamng.drive" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://avatars.githubusercontent.com/u/6404024?s=280&amp;v=4" alt="BeamNG.drive Mobile" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">BeamNG.drive Mobile</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v0.32.0.0</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- GTA 5 -->
+      <div class="game-card animate-in delay-1" data-game="gta5" data-link="https://www.modxnet.com/GTA%205%20Mobile/" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://i.pinimg.com/736x/8f/01/03/8f010359c57da7850e723fa17a53b55e.jpg" alt="GTA 5 Mobile" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">Grand Theft Auto V Mobile</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v1.0.3095/1.68</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Assetto Corsa -->
+      <div class="game-card animate-in delay-2" data-game="assetto" data-link="https://www.modxnet.com/Assetto%20Corsa/" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://i.postimg.cc/mgStnz0K/Picsart-25-10-16-14-24-02-706.jpg" alt="Assetto Corsa Mobile" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">Assetto Corsa Mobile</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v1.16.4</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Forza Horizon 5 -->
+      <div class="game-card animate-in delay-3" data-game="forza" data-link="https://modxnet.com/Forza-horizon5" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://images.seeklogo.com/logo-png/40/1/forza-horizon-5-logo-png_seeklogo-406612.png" alt="Forza Horizon 5 Mobile" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">Forza Horizon 5 Mobile</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v1.656.386.0</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Euro Truck Simulator -->
+      <div class="game-card animate-in" data-game="eurotruck" data-link="https://modxnet.com/Euro-Truck-Simulator" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://i.pinimg.com/564x/32/ae/e5/32aee5919f1c4e81da58627d21b3323a.jpg" alt="Euro Truck Simulator" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">Euro Truck Simulator 2 Mobile</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v1.0.0</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- CarX Street -->
+      <div class="game-card animate-in delay-1" data-game="carx" data-link="https://modxnet.com/CarXstreet-Mod" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4pqJlpezWAKhl0bwwWy1GIc_zVOGXjHvz9Q&amp;s" alt="CarX Street Mobile" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">CarX Street Mod</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v1.3.0</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Watch Dogs 2 -->
+      <div class="game-card animate-in delay-2" data-game="watchdogs" data-link="https://modxnet.com/Watchdogs-2" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://images.steamusercontent.com/ugc/180542583658076938/524D520DFF7C6671219DF93F38B195D435B93786/?imw=637&amp;imh=358&amp;ima=fit&amp;impolicy=Letterbox&amp;imcolor=%23000000&amp;letterbox=true" alt="Watch Dogs 2 Mobile" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">Watch Dogs 2 Mobile</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v1.0.5</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+      
+      <!-- Rooftops & Alleys Mobile -->
+      <div class="game-card animate-in delay-3" data-game="rooftops" data-link="https://modxnet.com/Rooftops&amp;Alleys" bis_skin_checked="1" style="opacity: 1;">
+        <img src="https://i.postimg.cc/W1bm7TRt/Fh-T2ixl-Wyl9-TPswg-KLF0j-Pp9j-Nuq.png" alt="Rooftops &amp; Alleys Mobile" class="game-thumbnail" loading="lazy">
+        <div class="game-info" bis_skin_checked="1">
+          <div class="game-title" bis_skin_checked="1">Rooftops &amp; Alleys Mobile</div>
+          <div class="game-meta" bis_skin_checked="1">
+            <span class="game-version">v2.1.0</span>
+            <div class="game-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      <div class="game-card-click-effect" bis_skin_checked="1"></div></div>
+    </div>
+    
+    <!-- View All Button -->
+    <a href="games.html" class="view-all-btn">
+      View All Games <i class="fas fa-chevron-right"></i>
+    </a>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section class="contact-section" id="contact">
+    <div class="section" bis_skin_checked="1">
+      <div class="section-header" bis_skin_checked="1">
+        <h2 class="title-section">Need Help?</h2>
+      </div>
+      <div class="contact-container" bis_skin_checked="1">
+        <button class="contact-btn" id="contactBtn">
+          <i class="fas fa-envelope"></i> Contact Us
+        </button>
+        
+        <div id="contactForm" bis_skin_checked="1">
+          <h2>Send us a message</h2>
+          <form id="form" onsubmit="return validateContactForm()">
+            <div class="form-group" bis_skin_checked="1">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Enter your name">
+              <span class="error" id="nameError"></span>
+            </div>
+            
+            <div class="form-group" bis_skin_checked="1">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" class="form-control" placeholder="Enter your email">
+              <span class="error" id="emailError"></span>
+            </div>
+            
+            <div class="form-group" bis_skin_checked="1">
+              <label for="message">Your Message</label>
+              <textarea id="message" class="form-control" placeholder="How can we help you?"></textarea>
+              <span class="error" id="messageError"></span>
+            </div>
+            
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="newsletter-container" bis_skin_checked="1">
+      <h2>Stay Updated</h2>
+      <p>Subscribe to get notified about new game releases and exclusive mods.</p>
+      
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" class="newsletter-input" required="">
+        <button type="submit" class="newsletter-button">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- Floating Help Button -->
+  <div class="help-button" id="helpButton" bis_skin_checked="1">
+    <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#000000">
+      <path d="M486.03-285Q502-285 513-296.03q11-11.03 11-27T512.97-350q-11.03-11-27-11T459-349.97q-11 11.03-11 27T459.03-296q11.03 11 27 11ZM453-433h57q0-15 2-26.5t7-22.5q5-11 14-22t22.14-24.14Q588-561 601-586.5t13-53.5q0-53-34-84t-91.52-31q-51.87 0-88.17 24.5Q364-706 347-663l53 22q14-28 36.2-42.5Q458.4-698 488-698q32 0 50.5 16t18.5 44.1q0 19.9-11 38.4t-37 43.99q-17 15.51-27.5 28.37Q471-514.29 464-500q-5.92 14.37-8.46 30.19Q453-454 453-433Zm27 393L360-160H180q-24 0-42-18.5T120-220v-600q0-24 18-42t42-18h600q23 0 41.5 18t18.5 42v600q0 23-18.5 41.5T780-160H600L480-40ZM180-220h204l96 96 96-96h204v-600H180v600Zm300-297Z"/>
+    </svg>
+  </div>
+
+  <!-- Game Detail Modal -->
+  <div class="modal game-detail-modal" id="gameDetailModal" bis_skin_checked="1">
+    <div class="modal-content" bis_skin_checked="1">
+      <span class="close-modal" id="closeGameDetailModal">×</span>
+      <div class="game-detail-header" bis_skin_checked="1">
+        <img id="detailThumbnail" src="" alt="Game Thumbnail" class="game-detail-thumbnail">
+        <div bis_skin_checked="1">
+          <h3 id="detailTitle" class="game-detail-title">Game Title</h3>
+          <div id="detailMeta" class="game-detail-meta" bis_skin_checked="1">
+            <span id="detailVersion">v1.0.0</span>
+            <div id="detailRating" class="game-detail-rating" bis_skin_checked="1">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="game-detail-screenshots" bis_skin_checked="1">
+        <img src="https://i.ibb.co/VYfy7Bcs/Picsart-25-03-08-05-57-01-681.jpg" class="game-detail-screenshot" loading="lazy">
+        <img src="https://i.ibb.co/FzQ7s9s/gta5.jpg" class="game-detail-screenshot" loading="lazy">
+        <img src="https://i.ibb.co/yFvT3ZWd/Picsart-25-02-25-00-54-38-367.jpg" class="game-detail-screenshot" loading="lazy">
+      </div>
+      
+      <div class="game-detail-content" bis_skin_checked="1">
+        <p id="detailDescription" class="game-detail-description">
+          Experience the ultimate mobile gaming with this premium mod. Unlock all features, get unlimited resources, and enjoy ad-free gameplay. This mod has been tested and verified to work on most devices.
+        </p>
+        
+        <div class="game-detail-features" bis_skin_checked="1">
+          <h4>Mod Features:</h4>
+          <ul>
+            <li>Unlimited Money/Coins</li>
+            <li>All Vehicles/Characters Unlocked</li>
+            <li>Premium Features Enabled</li>
+            <li>No Ads</li>
+            <li>Increased Performance</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="game-detail-buttons" bis_skin_checked="1">
+        <button class="btn btn-primary" id="downloadGameBtn">
+          <i class="fas fa-download"></i> Download Now
+        </button>
+        <button class="btn btn-dark" onclick="document.getElementById('gameDetailModal').classList.remove('active')">
+          <i class="fas fa-times"></i> Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Help Modal -->
+  <div class="modal" id="helpModal" bis_skin_checked="1">
+    <div class="modal-content" bis_skin_checked="1">
+      <span class="close-modal" id="closeHelpModal">×</span>
+      <h3 class="modal-title">Help Center</h3>
+      <div class="modal-body" bis_skin_checked="1">
+        <h4>How to Download Games</h4>
+        <p>To access our free downloads, we require users to complete a simple offer. These offers help support our platform and keep it free for everyone.</p>
+        
+        <p>The offers may include:</p>
+        <ul style="margin: 15px 0 20px 20px;">
+          <li style="margin-bottom: 8px;">Trying an app or game</li>
+          <li style="margin-bottom: 8px;">Completing a short survey</li>
+          <li style="margin-bottom: 8px;">Signing up for a service</li>
+        </ul>
+        
+        <p>All offers are safe and legitimate. Thank you for your support!</p>
+        
+        <h4 style="margin-top: 20px;">Download Steps:</h4>
+        <ol style="margin-left: 20px;">
+          <li style="margin-bottom: 10px;">Click on the game you want to download</li>
+          <li style="margin-bottom: 10px;">Complete the simple offer (usually takes less than 1 minute)</li>
+          <li style="margin-bottom: 10px;">Get your download link</li>
+          <li style="margin-bottom: 10px;">Install and enjoy!</li>
+        </ol>
+        
+        <div style="margin-top: 25px; padding: 15px; background: var(--darker); border-radius: var(--border-radius);" bis_skin_checked="1">
+          <h4 style="color: var(--primary); margin-bottom: 10px;">Installation Tips:</h4>
+          <ul style="margin-left: 20px;">
+            <li style="margin-bottom: 8px;">Make sure to enable "Unknown Sources" in your device settings</li>
+            <li style="margin-bottom: 8px;">Some games may require additional data files after installation</li>
+            <li style="margin-bottom: 8px;">If you encounter issues, try clearing the app cache</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer" bis_skin_checked="1">
+        <button class="btn btn-primary" id="closeHelpBtn">Got it, thanks!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal" bis_skin_checked="1">
+    <div class="modal-content" bis_skin_checked="1">
+      <span class="close-modal" id="closeLoginModal">×</span>
+      <h3 class="modal-title">Login to Your Account</h3>
+      <div class="modal-body" bis_skin_checked="1">
+        <form class="auth-form">
+          <div class="form-group" bis_skin_checked="1">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" class="form-control" placeholder="Your email address" required="">
+          </div>
+          <div class="form-group" bis_skin_checked="1">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" class="form-control" placeholder="Your password" required="">
+          </div>
+          <div class="form-footer" bis_skin_checked="1">
+            <div class="form-remember" bis_skin_checked="1">
+              <input type="checkbox" id="rememberMe">
+              <label for="rememberMe">Remember me</label>
+            </div>
+            <a href="forgot-password.html" class="form-link">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+        <div class="auth-divider" bis_skin_checked="1">
+          <span>or login with</span>
+        </div>
+        <div class="social-login" bis_skin_checked="1">
+          <button class="btn btn-outline">
+            <i class="fab fa-google"></i> Google
+          </button>
+          <button class="btn btn-outline">
+            <i class="fab fa-facebook-f"></i> Facebook
+          </button>
+        </div>
+        <div class="auth-switch" bis_skin_checked="1">
+          Don't have an account? <a href="#" id="switchToRegister">Register</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div class="modal" id="registerModal" bis_skin_checked="1">
+    <div class="modal-content" bis_skin_checked="1">
+      <span class="close-modal" id="closeRegisterModal">×</span>
+      <h3 class="modal-title">Create an Account</h3>
+      <div class="modal-body" bis_skin_checked="1">
+        <form class="auth-form">
+          <div class="form-group" bis_skin_checked="1">
+            <label for="registerUsername">Username</label>
+            <input type="text" id="registerUsername" class="form-control" placeholder="Choose a username" required="">
+          </div>
+          <div class="form-group" bis_skin_checked="1">
+            <label for="registerEmail">Email</label>
+            <input type="email" id="registerEmail" class="form-control" placeholder="Your email address" required="">
+          </div>
+          <div class="form-group" bis_skin_checked="1">
+            <label for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" class="form-control" placeholder="Create a password" required="">
+          </div>
+          <div class="form-group" bis_skin_checked="1">
+            <label for="registerConfirm">Confirm Password</label>
+            <input type="password" id="registerConfirm" class="form-control" placeholder="Confirm your password" required="">
+          </div>
+          <div class="form-remember" bis_skin_checked="1">
+            <input type="checkbox" id="agreeTerms" required="">
+            <label for="agreeTerms">I agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a></label>
+          </div>
+          <button type="submit" class="btn btn-primary">Register</button>
+        </form>
+        <div class="auth-divider" bis_skin_checked="1">
+          <span>or register with</span>
+        </div>
+        <div class="social-login" bis_skin_checked="1">
+          <button class="btn btn-outline">
+            <i class="fab fa-google"></i> Google
+          </button>
+          <button class="btn btn-outline">
+            <i class="fab fa-facebook-f"></i> Facebook
+          </button>
+        </div>
+        <div class="auth-switch" bis_skin_checked="1">
+          Already have an account? <a href="#" id="switchToLogin">Login</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" bis_skin_checked="1">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMessage">Notification message here</span>
+  </div>
+    
+  <!-- JavaScript -->
+  <script>
+    // DOM Elements
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const helpButton = document.getElementById('helpButton');
+    const helpModal = document.getElementById('helpModal');
+    const closeHelpModal = document.getElementById('closeHelpModal');
+    const closeHelpBtn = document.getElementById('closeHelpBtn');
+    const loginBtn = document.getElementById('loginBtn');
+    const registerBtn = document.getElementById('registerBtn');
+    const mobileLoginBtn = document.getElementById('mobileLoginBtn');
+    const mobileRegisterBtn = document.getElementById('mobileRegisterBtn');
+    const loginModal = document.getElementById('loginModal');
+    const registerModal = document.getElementById('registerModal');
+    const closeLoginModal = document.getElementById('closeLoginModal');
+    const closeRegisterModal = document.getElementById('closeRegisterModal');
+    const switchToRegister = document.getElementById('switchToRegister');
+    const switchToLogin = document.getElementById('switchToLogin');
+    const toast = document.getElementById('toast');
+    const toastMessage = document.getElementById('toastMessage');
+    const contactForm = document.getElementById('contactForm');
+    const contactBtn = document.getElementById('contactBtn');
+    const gameDetailModal = document.getElementById('gameDetailModal');
+    const closeGameDetailModal = document.getElementById('closeGameDetailModal');
+    const gamesSearchInput = document.getElementById('gamesSearchInput');
+    const gamesList = document.getElementById('gamesList');
+    const gameCards = document.querySelectorAll('.game-card');
+    const downloadGameBtn = document.getElementById('downloadGameBtn');
+    const gridViewBtn = document.getElementById('gridViewBtn');
+    const listViewBtn = document.getElementById('listViewBtn');
+    const gridView = document.getElementById('gridView');
+    const listView = document.getElementById('listView');
+    
+    // View Toggle Functionality
+    function toggleView(view) {
+      if (view === 'grid') {
+        gridView.style.display = 'grid';
+        listView.style.display = 'none';
+        gridViewBtn.classList.add('active');
+        listViewBtn.classList.remove('active');
+      } else {
+        gridView.style.display = 'none';
+        listView.style.display = 'block';
+        gridViewBtn.classList.remove('active');
+        listViewBtn.classList.add('active');
+      }
+    }
+    
+    // Set default view to grid
+    toggleView('grid');
+    
+    // Add event listeners to toggle buttons
+    gridViewBtn.addEventListener('click', () => toggleView('grid'));
+    listViewBtn.addEventListener('click', () => toggleView('list'));
+    
+    // Mobile Menu Toggle
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+      menuToggle.querySelector('i').classList.toggle('fa-times');
+      menuToggle.querySelector('i').classList.toggle('fa-bars');
+    });
+    
+    // Close mobile menu when clicking on a link
+    document.querySelectorAll('.mobile-nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+        menuToggle.querySelector('i').classList.remove('fa-times');
+        menuToggle.querySelector('i').classList.add('fa-bars');
+      });
+    });
+    
+    // Game card click handlers with visual effects
+    document.querySelectorAll('.game-card, .game-card-grid').forEach(card => {
+      // Add click effect element
+      const clickEffect = document.createElement('div');
+      clickEffect.className = 'game-card-click-effect';
+      card.appendChild(clickEffect);
+      
+      card.addEventListener('click', (e) => {
+        // Check if click was on a link/button inside card
+        if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
+        
+        // Add active class for visual effect
+        card.classList.add('active');
+        
+        // Remove the effect after animation completes
+        setTimeout(() => {
+          card.classList.remove('active');
+        }, 600);
+        
+        // Redirect after a short delay to allow effect to be seen
+        const gameLink = card.getAttribute('data-link');
+        if (gameLink) {
+          setTimeout(() => {
+            window.open(gameLink, '_blank');
+          }, 300);
+        }
+      });
+    });
+
+    // Help Modal
+    helpButton.addEventListener('click', () => {
+      helpModal.classList.add('active');
+    });
+    
+    [closeHelpModal, closeHelpBtn].forEach(el => {
+      el.addEventListener('click', () => {
+        helpModal.classList.remove('active');
+      });
+    });
+    
+    // Game Detail Modal
+    closeGameDetailModal.addEventListener('click', () => {
+      gameDetailModal.classList.remove('active');
+    });
+    
+    // Live search functionality
+    gamesSearchInput.addEventListener('input', () => {
+      const searchTerm = gamesSearchInput.value.toLowerCase();
+      
+      // Search in grid view
+      document.querySelectorAll('.game-card-grid').forEach(card => {
+        const title = card.querySelector('.game-title-grid').textContent.toLowerCase();
+        if (title.includes(searchTerm)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      
+      // Search in list view
+      document.querySelectorAll('.game-card').forEach(card => {
+        const title = card.querySelector('.game-title').textContent.toLowerCase();
+        if (title.includes(searchTerm)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+    
+    // Show/hide help button on scroll
+    let lastScrollPosition = 0;
+    const scrollThreshold = 200;
+    
+    window.addEventListener('scroll', () => {
+      const currentScrollPosition = window.pageYOffset || document.documentElement.scrollTop;
+      
+      if (currentScrollPosition > scrollThreshold) {
+        helpButton.classList.add('visible');
+      } else {
+        helpButton.classList.remove('visible');
+      }
+      
+      lastScrollPosition = currentScrollPosition;
+    });
+    
+    // Auth Modals
+    function showLoginModal() {
+      loginModal.classList.add('active');
+      mobileMenu.classList.remove('active');
+      menuToggle.querySelector('i').classList.remove('fa-times');
+      menuToggle.querySelector('i').classList.add('fa-bars');
+    }
+    
+    function showRegisterModal() {
+      registerModal.classList.add('active');
+      mobileMenu.classList.remove('active');
+      menuToggle.querySelector('i').classList.remove('fa-times');
+      menuToggle.querySelector('i').classList.add('fa-bars');
+    }
+    
+    loginBtn.addEventListener('click', showLoginModal);
+    mobileLoginBtn.addEventListener('click', showLoginModal);
+    
+    registerBtn.addEventListener('click', showRegisterModal);
+    mobileRegisterBtn.addEventListener('click', showRegisterModal);
+    
+    [closeLoginModal, closeRegisterModal].forEach(el => {
+      el.addEventListener('click', () => {
+        loginModal.classList.remove('active');
+        registerModal.classList.remove('active');
+      });
+    });
+    
+    switchToRegister.addEventListener('click', (e) => {
+      e.preventDefault();
+      loginModal.classList.remove('active');
+      registerModal.classList.add('active');
+    });
+    
+    switchToLogin.addEventListener('click', (e) => {
+      e.preventDefault();
+      registerModal.classList.remove('active');
+      loginModal.classList.add('active');
+    });
+    
+    // Close modals when clicking outside
+    window.addEventListener('click', (e) => {
+      if (e.target.classList.contains('modal')) {
+        document.querySelectorAll('.modal').forEach(modal => {
+          modal.classList.remove('active');
+        });
+      }
+    });
+    
+    // Show Toast Notification
+    function showToast(message, type = 'success') {
+      toastMessage.textContent = message;
+      toast.className = `toast ${type} show`;
+      
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 3000);
+    }
+    
+    // Contact Form Toggle
+    contactBtn.addEventListener('click', () => {
+      contactForm.style.display = contactForm.style.display === 'block' ? 'none' : 'block';
+    });
+    
+    // Contact Form Validation
+    function validateContactForm() {
+      let isValid = true;
+      
+      // Reset errors
+      document.getElementById('nameError').textContent = '';
+      document.getElementById('emailError').textContent = '';
+      document.getElementById('messageError').textContent = '';
+      
+      // Validate name
+      const name = document.getElementById('name').value.trim();
+      if (name === '') {
+        document.getElementById('nameError').textContent = 'Name is required';
+        isValid = false;
+      }
+      
+      // Validate email
+      const email = document.getElementById('email').value.trim();
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        document.getElementById('emailError').textContent = 'Valid email is required';
+        isValid = false;
+      }
+      
+      // Validate message
+      const message = document.getElementById('message').value.trim();
+      if (message.length < 10) {
+        document.getElementById('messageError').textContent = 'Message must be at least 10 characters';
+        isValid = false;
+      }
+      
+      if (isValid) {
+        showToast('Your message has been sent! We will contact you soon.');
+        document.getElementById('form').reset();
+        contactForm.style.display = 'none';
+      }
+      
+      return false; // Prevent form submission
+    }
+    
+    // Form Submissions
+    document.querySelectorAll('.auth-form').forEach(form => {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        showToast('Form submitted successfully!');
+        form.reset();
+        loginModal.classList.remove('active');
+        registerModal.classList.remove('active');
+      });
+    });
+    
+    document.querySelector('.newsletter-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      showToast('Thanks for subscribing to our newsletter!');
+      e.target.reset();
+    });
+    
+    // Animation on scroll
+    function animateOnScroll() {
+      const elements = document.querySelectorAll('.animate-in');
+      
+      elements.forEach(element => {
+        const elementPosition = element.getBoundingClientRect().top;
+        const screenPosition = window.innerHeight / 1.3;
+        
+        if (elementPosition < screenPosition) {
+          element.style.opacity = '1';
+        }
+      });
+    }
+    
+    window.addEventListener('scroll', animateOnScroll);
+    window.addEventListener('load', animateOnScroll);
+    
+    // Initialize animations
+    animateOnScroll();
+  </script>
+
+
+
+
+
+
+
+
+</body>
+</html>
